@@ -9,7 +9,11 @@
 - Visual identity, branding and festival graphics
 - Grids, typography and visual systems
 - Photography
-- Front-end and small side projects, like my Telegram bot **DM (Daily Manager)**
+- Front-end and small side projects
+
+🚧 **Projects**:
+- 🏳️‍🌈 **Alkmaar Pride** - volunteer on the media team. Campaign ideas, slogans, visuals and a redesign of the [alkmaarpride.nl](https://alkmaarpride.nl) website in the brand's identity.
+- 🤖 **[DM (Daily Manager)](https://github.com/Inf-sp/morning-bot)** - my personal Telegram bot for daily planning, built in Python.
 
 🌟 **Tools & Skills**:
 
