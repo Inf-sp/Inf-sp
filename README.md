@@ -17,11 +17,6 @@ A Telegram bot I built for myself in Python. It handles my mornings, the weather
 
 ### Earlier work
 
-**KADBA**<br>
-Logo, packaging, business cards and the website, from Figma to code.
-
-<img src="./work/kadba-site.jpg" width="100%" alt="KADBA mobile website screens in black, white and red">
-
 <table>
 <tr>
 <td width="50%" valign="top"><img src="./work/plan-b.jpg" alt="A row of yellow and black Plan B energy drink cans on a black background"><br><b>Plan B</b><br>In-store screens, social media photography, brochures and presentations.</td>
