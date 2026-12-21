@@ -1,37 +1,46 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Dmitry, set in modular letters that snap to a grid">
-</picture>
+### 👋 Hi, I'm Dmitry
 
-I'm a designer and photographer in Alkmaar, the Netherlands. I trained as an ICT engineer and worked as a system administrator. Since 2016 I've designed logos, packaging, posters and interfaces.
+🎨 Designer and photographer with 10 years of experience and a background in ICT engineering.
 
-### Working on
+🌍 **Location**: Alkmaar, the Netherlands
 
-**Alkmaar Pride**<br>
-I've volunteered on the media team since March 2025: flags, posters, social media and campaign ideas. Right now I'm redesigning [alkmaarpride.nl](https://alkmaarpride.nl).
+🧩 **What I do**:
+- UI/UX and interface design
+- Visual identity, posters, packaging and print
+- Photography and photo editing
+- Social media visuals and newsletters
 
-<img src="./work/alkmaar-pride-flag.jpg" width="100%" alt="Pink Alkmaar Pride flag with a white castle tower and a rainbow, flying against a blue sky">
+🚧 **Projects**:
+- 🏳️‍🌈 **Alkmaar Pride** - volunteer on the media team since March 2025. Flags, posters, social media and a redesign of [alkmaarpride.nl](https://alkmaarpride.nl).
+- 🤖 **[DM (Daily Manager)](https://github.com/Inf-sp/morning-bot)** - my own Telegram bot in Python. Mornings, weather, Dutch vocabulary and what to watch next.
 
-**[Daily Manager](https://github.com/Inf-sp/morning-bot)**<br>
-A Telegram bot I built for myself in Python. It handles my mornings, the weather, Dutch vocabulary and what to watch next.
-
-### Earlier work
+🖼️ **Selected work**:
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="./work/plan-b.jpg" alt="A row of yellow and black Plan B energy drink cans on a black background"><br><b>Plan B</b><br>In-store screens, social media photography, brochures and presentations.</td>
-<td width="50%" valign="top"><img src="./work/vitasystem.jpg" alt="Pink Vitasystem advert with a bottle of vitamin water and flying berries"><br><b>Vitasystem</b><br>Campaign visuals and brochure templates.</td>
+<td width="33%" valign="top"><img src="./work/alkmaar-pride-flag.jpg" alt="Pink Alkmaar Pride flag with a white castle tower and a rainbow"><br><b>Alkmaar Pride</b><br>Flag</td>
+<td width="33%" valign="top"><img src="./work/plan-b.jpg" alt="A row of yellow and black Plan B energy drink cans"><br><b>Plan B</b><br>Photography, in-store screens, print</td>
+<td width="33%" valign="top"><img src="./work/vitasystem.jpg" alt="Pink Vitasystem advert with a bottle and flying berries"><br><b>Vitasystem</b><br>Campaign visuals, brochures</td>
 </tr>
 </table>
 
-I also take photos at LGBTI+ community events in Amsterdam and build newsletters for Pride and Sports. Stichting FRNL is another organisation I've designed for.
+🌟 **Tools & Skills**:
 
-### Tools
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/photoshop/photoshop-original.svg" title="Photoshop" alt="Photoshop" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/illustrator/illustrator-plain.svg" title="Illustrator" alt="Illustrator" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/svelte/svelte-original.svg" title="Svelte" alt="Svelte" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>
+</div>
 
-Figma, Photoshop, Illustrator, InDesign, Lightroom and Mailchimp. HTML, CSS and SvelteKit, plus basic JavaScript.
+Also InDesign, Lightroom and Mailchimp.
 
-### Looking for
+🔍 **Looking for**: a part-time design role in or around Alkmaar
 
-A part-time design role in or around Alkmaar. Write to me at [inf_sp@icloud.com](mailto:inf_sp@icloud.com).
-
-<sub>The banner is drawn by [a short Python script](./assets/build.py) on a 25 × 6 grid. Reload to see it snap again.</sub>
+📫 **Contact**: [inf_sp@icloud.com](mailto:inf_sp@icloud.com)
