@@ -23,6 +23,6 @@ Figma, Photoshop, Illustrator and InDesign. HTML and CSS, plus basic JavaScript.
 
 ### Looking for
 
-A UI/UX or digital design role in the Netherlands.
+A part-time design role in or around Alkmaar. Write to me at [inf_sp@icloud.com](mailto:inf_sp@icloud.com).
 
 <sub>The banner is drawn by [a short Python script](./assets/build.py) on a 25 × 6 grid. Reload to see it snap again.</sub>
