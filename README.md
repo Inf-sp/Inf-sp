@@ -10,16 +10,30 @@ I'm a designer and photographer in Alkmaar, the Netherlands. I trained as an ICT
 **Alkmaar Pride**<br>
 I've volunteered on the media team since March 2025: flags, posters, social media and campaign ideas. Right now I'm redesigning [alkmaarpride.nl](https://alkmaarpride.nl).
 
+<img src="./work/alkmaar-pride-flag.jpg" width="100%" alt="Pink Alkmaar Pride flag with a white castle tower and a rainbow, flying against a blue sky">
+
 **[Daily Manager](https://github.com/Inf-sp/morning-bot)**<br>
 A Telegram bot I built for myself in Python. It handles my mornings, the weather, Dutch vocabulary and what to watch next.
 
-### Before that
+### Earlier work
 
-Freelance design for Stichting FRNL, the energy drink Plan B and the vitamin water Vitasystem.
+**KADBA**<br>
+Logo, packaging, business cards and the website, from Figma to code.
+
+<img src="./work/kadba-site.jpg" width="100%" alt="KADBA mobile website screens in black, white and red">
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="./work/plan-b.jpg" alt="A row of yellow and black Plan B energy drink cans on a black background"><br><b>Plan B</b><br>In-store screens, social media photography, brochures and presentations.</td>
+<td width="50%" valign="top"><img src="./work/vitasystem.jpg" alt="Pink Vitasystem advert with a bottle of vitamin water and flying berries"><br><b>Vitasystem</b><br>Campaign visuals and brochure templates.</td>
+</tr>
+</table>
+
+I also take photos at LGBTI+ community events in Amsterdam and build newsletters for Pride and Sports. Stichting FRNL is another organisation I've designed for.
 
 ### Tools
 
-Figma, Photoshop, Illustrator and InDesign. HTML and CSS, plus basic JavaScript.
+Figma, Photoshop, Illustrator, InDesign, Lightroom and Mailchimp. HTML, CSS and SvelteKit, plus basic JavaScript.
 
 ### Looking for
 
