@@ -14,16 +14,6 @@
 - 🏳️‍🌈 **Alkmaar Pride** - volunteer on the media team since March 2025. Flags, posters, social media and a redesign of [alkmaarpride.nl](https://alkmaarpride.nl).
 - 🤖 **[DM (Daily Manager)](https://github.com/Inf-sp/morning-bot)** - my own Telegram bot in Python. Mornings, weather, Dutch vocabulary and what to watch next.
 
-🖼️ **Selected work**:
-
-<table>
-<tr>
-<td width="33%" valign="top"><img src="./work/alkmaar-pride-flag.jpg" alt="Pink Alkmaar Pride flag with a white castle tower and a rainbow"><br><b>Alkmaar Pride</b><br>Flag</td>
-<td width="33%" valign="top"><img src="./work/plan-b.jpg" alt="A row of yellow and black Plan B energy drink cans"><br><b>Plan B</b><br>Photography, in-store screens, print</td>
-<td width="33%" valign="top"><img src="./work/vitasystem.jpg" alt="Pink Vitasystem advert with a bottle and flying berries"><br><b>Vitasystem</b><br>Campaign visuals, brochures</td>
-</tr>
-</table>
-
 🌟 **Tools & Skills**:
 
 <div>
